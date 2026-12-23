@@ -1,5 +1,6 @@
 export default {
     "home": "Home",
     "apis": "APIs",
-    "catalog": "Catalog"
+    "catalog": "Catalog",
+    "settings": "Settings"
   }
